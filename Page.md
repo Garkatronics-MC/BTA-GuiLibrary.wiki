@@ -53,8 +53,6 @@ The `Page` class serves as a base class for creating custom pages within the fra
 - **`void setMouseY(int mouseY)`**  
   Sets the mouse Y coordinate.
 
-# Router
-
 # Router Class
 
 The `Router` class manages the navigation between different pages in the application. It allows for registering routes, navigating between them, and rendering the currently active page.
