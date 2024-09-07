@@ -83,3 +83,39 @@ The `Router` class manages the navigation between different pages in the applica
 
 - **`Page getCurrentPage()`**  
   Returns the current page, or null if no page is currently selected.
+
+---
+
+# PageGui Class
+
+The `PageGui` class extends `GuiContainer` and integrates with the `Router` to manage page rendering and user interactions within a Minecraft GUI. It allows for dynamic resizing and updates based on user input.
+
+## Key Features
+
+- **Router Integration**: Manages page navigation and rendering using a static `Router` instance.
+  
+- **Dynamic Resizing**: Adjusts the size of the GUI based on Minecraft's resolution and emits resize events.
+
+- **Mouse Handling**: Tracks mouse coordinates for interaction within the GUI.
+
+## Methods
+
+- **`void config(PageGuiConfig config)`**  
+  Sets the configuration for the page GUI.
+
+- **`void update()`**  
+  Updates the GUI based on the current resolution and mouse coordinates. Emits a resize signal if the dimensions change.
+
+- **`void drawGuiContainerBackgroundLayer(float f)`**  
+  Called to render the background layer of the GUI. Updates and renders the current page.
+
+- **`void drawScreen(int mouseX, int mouseY, float partialTick)`**  
+  Called to render the screen. Updates mouse coordinates for interaction.
+
+- **`void drawGuiContainerForegroundLayer()`**  
+  Called to render the foreground layer of the GUI. 
+
+## Signals
+
+- **`Signal<Tuple<Integer, Integer>> onResize`**  
+  Emits a signal with the new width and height whenever the GUI is resized.
