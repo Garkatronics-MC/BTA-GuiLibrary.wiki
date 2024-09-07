@@ -52,3 +52,36 @@ The `Page` class serves as a base class for creating custom pages within the fra
 
 - **`void setMouseY(int mouseY)`**  
   Sets the mouse Y coordinate.
+
+# Router
+
+# Router Class
+
+The `Router` class manages the navigation between different pages in the application. It allows for registering routes, navigating between them, and rendering the currently active page.
+
+## Key Features
+
+- **Route Management**: Register paths and associate them with specific pages.
+  
+- **Navigation**: Switch between pages based on the route path.
+
+- **Rendering**: Render the currently active page.
+
+- **Page Updates**: Update the current page with mouse coordinates.
+
+## Methods
+
+- **`void registerRoute(String path, Page page)`**  
+  Registers a route with a specific page.
+
+- **`void navigateTo(String path)`**  
+  Navigates to the page associated with the given path. If the path is not found, a 404 error is printed.
+
+- **`void renderCurrentPage()`**  
+  Renders the currently active page. Should be called in a loop to continuously render the page.
+
+- **`void updatePage(int mx, int my)`**  
+  Updates the current page with the mouse coordinates.
+
+- **`Page getCurrentPage()`**  
+  Returns the current page, or null if no page is currently selected.
