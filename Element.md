@@ -1,4 +1,3 @@
-## IElement
 # IElement Interface
 
 The `IElement` interface represents a GUI element with methods to manage texture, position, configuration, child elements, and dependencies.
