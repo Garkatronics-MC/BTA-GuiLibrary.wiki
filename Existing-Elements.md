@@ -10,3 +10,4 @@
 * Slot
 * Text
 * TextField
+* TextArea
