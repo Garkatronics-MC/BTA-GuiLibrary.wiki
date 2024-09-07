@@ -24,3 +24,14 @@ The `IClickable` interface defines the behavior for clickable GUI elements, prov
 ### Update
 - **`void update(int mouseX, int mouseY)`**  
   Updates the element's state based on the current mouse coordinates.
+
+---
+
+# IUpdatable Interface
+
+The `IUpdatable` interface defines a method for updating the state of an element.
+
+## Methods
+
+- **`void update()`**  
+  Updates the element's state. This method is typically called to refresh or recalculate the element's internal state.
