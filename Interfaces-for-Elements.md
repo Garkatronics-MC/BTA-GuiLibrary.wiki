@@ -60,3 +60,15 @@ The `IButton` interface extends the `IClickable` interface, adding button-specif
 
 - **`void toggle(boolean activate)`**  
   Toggles the button state on or off based on the given boolean.
+
+---
+
+# ILambda Interface
+
+The `ILambda` interface is a functional interface designed for executing an action on an `IElement`. It can be used to define custom behavior for elements in the GUI.
+
+## Methods
+
+- **`void execute(IElement element)`**  
+  Executes an action on the given `IElement`.
+
