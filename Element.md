@@ -84,3 +84,28 @@ The `IElement` interface represents a GUI element with methods to manage texture
 
 - **`IElement setGroup(String group)`**  
   Sets the group for the element.
+
+---
+
+# Element Class
+
+The `Element` class is an abstract class designed as a base for GUI elements. It implements the `IElement` interface and provides functionality such as texture handling, position management, child element rendering, and dependency injection. This class is intended to be extended to create more specialized GUI elements.
+
+## Key Features
+
+- **Texture Management**: The class manages the texture associated with the element and handles drawing the element based on its texture.
+  
+- **Positioning**: Provides methods to set and retrieve the element's X and Y coordinates, as well as set the element's position relative to the screen.
+
+- **Child Element Handling**: Manages child elements, allowing for the addition and positioning of nested elements.
+
+- **Configuration**: Integrates with `ElementConfig` for setting up specific configurations related to themes and placement.
+
+- **Dependency Injection**: Automatically injects necessary dependencies, such as the Minecraft instance, into child elements.
+
+- **Rendering**: Provides methods to render both the element and its children, taking into account various placements (e.g., center, top, bottom).
+
+## Intended Usage
+
+The `Element` class serves as a flexible base for GUI components. By extending this class, developers can create custom GUI elements that follow a consistent pattern for managing textures, positions, and configurations.
+
