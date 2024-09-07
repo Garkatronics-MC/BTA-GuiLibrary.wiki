@@ -35,3 +35,28 @@ The `IUpdatable` interface defines a method for updating the state of an element
 
 - **`void update()`**  
   Updates the element's state. This method is typically called to refresh or recalculate the element's internal state.
+
+---
+
+# IButton Interface
+
+The `IButton` interface extends the `IClickable` interface, adding button-specific functionality such as toggling states and handling enabled/disabled states.
+
+## Methods
+
+### Button State
+- **`boolean isOn()`**  
+  Checks if the button is currently in the "on" state (if applicable).
+
+- **`boolean isDisabled()`**  
+  Checks if the button is disabled.
+
+### Toggle Mode
+- **`IElement setToggleMode(boolean bool)`**  
+  Enables or disables toggle mode for the button.
+
+- **`boolean isToggle()`**  
+  Checks if the button is in toggle mode.
+
+- **`void toggle(boolean activate)`**  
+  Toggles the button state on or off based on the given boolean.
