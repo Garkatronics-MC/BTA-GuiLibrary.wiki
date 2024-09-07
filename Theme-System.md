@@ -12,27 +12,28 @@ The `ThemeManager` class manages GUI themes and their associated textures. It al
   - **`addTheme(String name, Map<String, String> properties)`**: Adds a new theme with the given name and texture mappings. The `properties` map associates element names with their corresponding texture file paths.
   - **`getProperties(String themeName)`**: Retrieves the texture mappings for a specified theme. If the theme does not exist, it returns an empty map.
 
-## Methods
+## Integration with `Element` Class
 
-- **`getInstance()`**: 
-  - **Returns**: The singleton instance of `ThemeManager`.
+The `ThemeManager` is integrated into the `Element` class through the `drawIt` function. This function automatically applies the textures from the current theme.
 
-- **`addTheme(String name, Map<String, String> properties)`**: 
-  - **Parameters**:
-    - `name`: The name of the theme.
-    - `properties`: A map where keys are element names and values are texture file paths.
-  - **Description**: Adds a new theme to the manager.
+- **Configuration**: You can control whether the theme textures are used by configuring the `Element` instance with `ElementConfig`. This allows you to enable or disable theme-based texture application based on your needs.
 
-- **`getProperties(String themeName)`**: 
-  - **Parameters**:
-    - `themeName`: The name of the theme to retrieve.
-  - **Returns**: A map of texture file paths for the specified theme. Returns an empty map if the theme is not found.
+## Adding Custom Themes
 
-## Example Usage
+To add a custom theme, use `ClassName.class.getSimpleName()` as the key for the texture mappings. This ensures that the texture mappings are correctly associated with the element classes. 
+
+### Example
+
+Here’s an example of how to add a custom theme with texture mappings for a class named `CustomElement`:
 
 ```java
-ThemeManager themeManager = ThemeManager.getInstance();
-Map<String, String> vanillaProperties = themeManager.getProperties("VANILLA");
-themeManager.addTheme("NEW_THEME", new HashMap<String, String>() {{
-    put("NewElement", "assets/textures/gui/NewElement.png");
-}});
+import java.util.HashMap;
+import java.util.Map;
+
+// Create a new theme with custom texture mappings
+Map<String, String> customThemeProperties = new HashMap<>();
+customThemeProperties.put(CustomElement.class.getSimpleName(), "assets/textures/gui/CustomElement.png");
+customThemeProperties.put(AnotherElement.class.getSimpleName(), "assets/textures/gui/AnotherElement.png");
+
+// Add the custom theme to the ThemeManager
+ThemeManager.getInstance().addTheme("CUSTOM_THEME", customThemeProperties);
