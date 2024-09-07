@@ -25,7 +25,7 @@ The `IElement` interface represents a GUI element with methods to manage texture
   Sets the Y position of the element.
 
 - **`IElement setPosition(int x, int y)`**  
-  Sets the X and Y position of the element.
+  Sets both the X and Y position of the element.
 
 ### Size Management
 - **`int getWidth()`**  
@@ -36,10 +36,10 @@ The `IElement` interface represents a GUI element with methods to manage texture
 
 ### Configuration
 - **`ElementConfig getConfig()`**  
-  Retrieves the configuration of the element.
+  Retrieves the element's configuration.
 
 - **`void setConfig(ElementConfig config)`**  
-  Sets the configuration for the element.
+  Sets the element's configuration.
 
 - **`IElement config(ElementConfig config)`**  
   Sets the configuration and returns the element instance.
@@ -52,14 +52,14 @@ The `IElement` interface represents a GUI element with methods to manage texture
   Sets the child elements.
 
 - **`IElement addChildren(IElement... children)`**  
-  Adds child elements to the element.
+  Adds child elements.
 
 ### Dependencies
 - **`void setMc(Minecraft mc)`**  
   Sets the Minecraft instance.
 
 - **`boolean hasDependency()`**  
-  Checks if the element has any dependencies.
+  Checks if the element has dependencies.
 
 ### Rendering
 - **`void draw()`**  
@@ -74,13 +74,13 @@ The `IElement` interface represents a GUI element with methods to manage texture
 
 ### Group and ID Management
 - **`String getGroup()`**  
-  Retrieves the group of the element.
+  Retrieves the element's group.
 
 - **`String getSid()`**  
   Retrieves the session identifier (SID) of the element.
 
 - **`IElement setSid(String sid)`**  
-  Sets the session identifier (SID) for the element.
+  Sets the session identifier (SID).
 
 - **`IElement setGroup(String group)`**  
   Sets the group for the element.
@@ -89,23 +89,22 @@ The `IElement` interface represents a GUI element with methods to manage texture
 
 # Element Class
 
-The `Element` class is an abstract class designed as a base for GUI elements. It implements the `IElement` interface and provides functionality such as texture handling, position management, child element rendering, and dependency injection. This class is intended to be extended to create more specialized GUI elements.
+The `Element` class is an abstract base for GUI elements, implementing the `IElement` interface. It provides texture handling, position management, child element rendering, and dependency injection. It is designed to be extended for creating specialized GUI elements.
 
 ## Key Features
 
-- **Texture Management**: The class manages the texture associated with the element and handles drawing the element based on its texture.
-  
-- **Positioning**: Provides methods to set and retrieve the element's X and Y coordinates, as well as set the element's position relative to the screen.
+- **Texture Management**: Handles the texture associated with the element and its rendering.
 
-- **Child Element Handling**: Manages child elements, allowing for the addition and positioning of nested elements.
+- **Positioning**: Manages the X and Y coordinates of the element, as well as its position relative to the screen.
 
-- **Configuration**: Integrates with `ElementConfig` for setting up specific configurations related to themes and placement.
+- **Child Element Handling**: Supports adding and positioning nested child elements.
 
-- **Dependency Injection**: Automatically injects necessary dependencies, such as the Minecraft instance, into child elements.
+- **Configuration**: Integrates with `ElementConfig` for theme and placement configurations.
 
-- **Rendering**: Provides methods to render both the element and its children, taking into account various placements (e.g., center, top, bottom).
+- **Dependency Injection**: Injects necessary dependencies, such as the Minecraft instance, into child elements.
+
+- **Rendering**: Renders the element and its children, considering various placements.
 
 ## Intended Usage
 
-The `Element` class serves as a flexible base for GUI components. By extending this class, developers can create custom GUI elements that follow a consistent pattern for managing textures, positions, and configurations.
-
+The `Element` class serves as a flexible base for GUI components. Extend this class to create custom GUI elements with consistent handling of textures, positions, and configurations.
