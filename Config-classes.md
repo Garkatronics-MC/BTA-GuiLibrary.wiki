@@ -186,3 +186,151 @@ The `PageGuiConfig` class extends the generic `Config` class to provide configur
 
   **Returns:**
   - The current instance of `PageGuiConfig` for method chaining.
+
+---
+
+# TextFieldConfig Class
+
+The `TextFieldConfig` class provides configuration options for text fields. It includes settings for colors, background drawing, and cursor properties.
+
+## Fields
+
+- **`focusBackgroundColor`**: The background color of the text field when it has focus.
+- **`focusTextColor`**: The text color of the text field when it has focus.
+- **`focusBorderColor`**: The border color of the text field when it has focus.
+- **`defaultBackgroundColor`**: The default background color of the text field.
+- **`defaultTextColor`**: The default text color of the text field.
+- **`defaultBorderColor`**: The default border color of the text field.
+- **`drawBackground`**: Determines whether the background should be drawn.
+- **`CURSOR_BLINK_INTERVAL`**: The interval (in milliseconds) at which the cursor blinks.
+- **`cursorCharacter`**: The character used to represent the cursor.
+
+## Methods
+
+### Static Methods
+
+- **`create()`**: Creates a new instance of `TextFieldConfig`.
+
+  **Returns:**
+  - A new instance of `TextFieldConfig`.
+
+### Getters
+
+- **`getFocusBackgroundColor()`**: Gets the background color when the text field is focused.
+
+  **Returns:**
+  - The background color in ARGB format.
+
+- **`getFocusTextColor()`**: Gets the text color when the text field is focused.
+
+  **Returns:**
+  - The text color in ARGB format.
+
+- **`getFocusBorderColor()`**: Gets the border color when the text field is focused.
+
+  **Returns:**
+  - The border color in ARGB format.
+
+- **`getDefaultBackgroundColor()`**: Gets the default background color of the text field.
+
+  **Returns:**
+  - The default background color in ARGB format.
+
+- **`getDefaultTextColor()`**: Gets the default text color of the text field.
+
+  **Returns:**
+  - The default text color in ARGB format.
+
+- **`getDefaultBorderColor()`**: Gets the default border color of the text field.
+
+  **Returns:**
+  - The default border color in ARGB format.
+
+- **`isDrawBackground()`**: Checks if the background should be drawn.
+
+  **Returns:**
+  - `true` if the background should be drawn; `false` otherwise.
+
+- **`getCursorBlinkInterval()`**: Gets the cursor blink interval.
+
+  **Returns:**
+  - The cursor blink interval in milliseconds.
+
+- **`getCursorCharacter()`**: Gets the character used to represent the cursor.
+
+  **Returns:**
+  - The cursor character as a `String`.
+
+### Setters
+
+- **`setFocusBackgroundColor(int focusBackgroundColor)`**: Sets the background color when the text field is focused.
+
+  **Parameters:**
+  - `focusBackgroundColor` - The background color in ARGB format.
+
+  **Returns:**
+  - The current instance of `TextFieldConfig` for method chaining.
+
+- **`setFocusTextColor(int focusTextColor)`**: Sets the text color when the text field is focused.
+
+  **Parameters:**
+  - `focusTextColor` - The text color in ARGB format.
+
+  **Returns:**
+  - The current instance of `TextFieldConfig` for method chaining.
+
+- **`setFocusBorderColor(int focusBorderColor)`**: Sets the border color when the text field is focused.
+
+  **Parameters:**
+  - `focusBorderColor` - The border color in ARGB format.
+
+  **Returns:**
+  - The current instance of `TextFieldConfig` for method chaining.
+
+- **`setDefaultBackgroundColor(int defaultBackgroundColor)`**: Sets the default background color of the text field.
+
+  **Parameters:**
+  - `defaultBackgroundColor` - The default background color in ARGB format.
+
+  **Returns:**
+  - The current instance of `TextFieldConfig` for method chaining.
+
+- **`setDefaultTextColor(int defaultTextColor)`**: Sets the default text color of the text field.
+
+  **Parameters:**
+  - `defaultTextColor` - The default text color in ARGB format.
+
+  **Returns:**
+  - The current instance of `TextFieldConfig` for method chaining.
+
+- **`setDefaultBorderColor(int defaultBorderColor)`**: Sets the default border color of the text field.
+
+  **Parameters:**
+  - `defaultBorderColor` - The default border color in ARGB format.
+
+  **Returns:**
+  - The current instance of `TextFieldConfig` for method chaining.
+
+- **`setDrawBackground(boolean drawBackground)`**: Sets whether the background should be drawn.
+
+  **Parameters:**
+  - `drawBackground` - A boolean indicating if the background should be drawn.
+
+  **Returns:**
+  - The current instance of `TextFieldConfig` for method chaining.
+
+- **`setCursorBlinkInterval(int cursorBlinkInterval)`**: Sets the cursor blink interval.
+
+  **Parameters:**
+  - `cursorBlinkInterval` - The interval in milliseconds at which the cursor blinks.
+
+  **Returns:**
+  - The current instance of `TextFieldConfig` for method chaining.
+
+- **`setCursorCharacter(String cursorCharacter)`**: Sets the character used to represent the cursor.
+
+  **Parameters:**
+  - `cursorCharacter` - The cursor character as a `String`.
+
+  **Returns:**
+  - The current instance of `TextFieldConfig` for method chaining.
