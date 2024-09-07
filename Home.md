@@ -24,7 +24,7 @@ Create a new issue with a clear description of the bug, steps to reproduce, and 
 ### Propose Changes or Features:
 
 Before proposing significant changes, discuss your idea with the maintainers by creating an issue or starting a discussion.
-For syntax changes or enhancements, provide a detailed explanation of the change and how it improves the framework.
+For structure changes or enhancements, provide a detailed explanation of the change and how it improves the framework.
 Submit a pull request with your proposed changes. Make sure to include a description of the changes and why they are necessary.
 ### Follow Coding Standards:
 
