@@ -38,7 +38,7 @@ AnimatedTexture animatedTexture = new AnimatedTexture(64, 64, frames, "path/to/a
 animatedTexture.startAnimation();
 
 // In your render method
-Minecraft mc = Minecraft.getMinecraft();
+Minecraft mc = Minecraft.getMinecraft(this);
 animatedTexture.draw(mc, 100, 100); // Draws the animated texture at (100, 100)
 
 // Update the texture in a game loop
