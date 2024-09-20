@@ -1,12 +1,10 @@
-# ThemeManager Class
-
 The `ThemeManager` class manages GUI themes and their associated textures. It allows you to define and retrieve different themes, each with specific texture mappings for various GUI elements.
 
 ## Key Features
 
 - **Singleton Pattern**: The `ThemeManager` follows the singleton design pattern, ensuring that only one instance of the class is created. You can access this instance via the `getInstance()` method.
 
-- **Default Themes**: Upon initialization, the class sets up default themes, including "VANILLA" and "DARK", with predefined mappings of element names to texture file paths.
+- **Default Themes**: Upon initialization, the class sets up default themes, including "VANILLA" and "DARK," with predefined mappings of element names to texture file paths.
 
 - **Add and Retrieve Themes**:
   - **`addTheme(String name, Map<String, String> properties)`**: Adds a new theme with the given name and texture mappings. The `properties` map associates element names with their corresponding texture file paths.
@@ -37,3 +35,6 @@ customThemeProperties.put(AnotherElement.class.getSimpleName(), "assets/textures
 
 // Add the custom theme to the ThemeManager
 ThemeManager.getInstance().addTheme("CUSTOM_THEME", customThemeProperties);
+```
+
+> **Note**: Starting from version 1.1.0, you must pass the theme name and the name (defined when adding the texture for the theme) in the `Texture` constructor when creating an element that requests a texture.
