@@ -1,4 +1,4 @@
-The **Page** class serves as a base class for creating custom pages in the application. It manages the layout, rendering, and elements contained within a page. By inheriting from this class, developers can create specific pages with custom content and behavior.
+The **Page** class serves as a base class for creating custom pages in the library. It manages the layout, rendering, and elements contained within a page. By inheriting from this class, developers can create specific pages with custom content and behavior.
 
 ## Description
 
