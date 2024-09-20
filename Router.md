@@ -1,5 +1,3 @@
-# Router Class
-
 The **Router** class is responsible for managing navigation between different pages in an application. It provides methods for route registration, page navigation, and rendering the current page.
 
 ## Description
