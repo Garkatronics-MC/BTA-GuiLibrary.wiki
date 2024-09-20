@@ -1,5 +1,3 @@
-# AdvancedContainer Class
-
 The `AdvancedContainer` class extends Minecraft's `Container` to manage custom inventory slots for both player inventory and a general inventory. It integrates slots based on the provided `Page` content and inventory objects. 
 
 ## Constructor
