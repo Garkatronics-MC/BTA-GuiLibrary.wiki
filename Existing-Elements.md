@@ -7,7 +7,8 @@
 * PlayerInventory
 * ProgressBar
 * Row
+* ScrollBar
 * Slot
 * Text
-* TextField
 * TextArea
+* TextField
