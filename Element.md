@@ -66,7 +66,13 @@ Retrieves the element's configuration, represented by an `ElementConfig` object.
 - **Returns:** `ElementConfig` - The element's configuration object.
 
 ### `IElement config(IElementConfigLambda<ElementConfig> configLambda)`
-Applies a configuration to the element using a lambda function.
+Applies a configuration to the element using a lambda function. Example:
+- ```java
+config(c -> c
+            .setChildrenPlacement(Placement.CENTER)  // Set the placement of children
+            .setSomeOtherProperty(true)              // Example of setting another property
+        );
+```
 
 - **Parameter:** `IElementConfigLambda<ElementConfig> configLambda` - The lambda function that applies the configuration.
 - **Returns:** `IElement` - The current instance of the element.
