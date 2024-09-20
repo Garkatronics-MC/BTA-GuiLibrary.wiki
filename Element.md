@@ -49,6 +49,7 @@ public class CustomElement extends Element {
         // Custom drawing logic here
     }
 }
+```
 
 ## Intended Usage
 
