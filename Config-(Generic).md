@@ -1,5 +1,3 @@
-# Config Class
-
 A generic configuration class used for setting up and managing configuration options such as themes and placements. It supports subclass-specific configurations using generics.
 
 ## Methods
