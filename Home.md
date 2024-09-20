@@ -1,14 +1,13 @@
-## Philosophy
+# **Philosophy**
 
-The philosophy of this framework is to avoid altering the existing Minecraft code. The design aims to keep the original code intact while providing an extensible and flexible system for managing GUIs.
+The **philosophy** of this framework is to avoid altering the existing code of **Minecraft**. The design aims to keep the original code intact while providing an **extensible** and **flexible** system for managing **Graphical User Interfaces (GUIs)**.
 
-## How It Works
+# **How It Works**
 
-This framework employs a hierarchy of nodes, where a parent node contains child nodes. It utilizes the following classes:
+This framework employs a **hierarchy of nodes**, where a parent node contains child nodes. It utilizes the following classes:
 
-- **`AdvancedGui`**: A Minecraft GUI adaptation designed to manage child elements, their placement, updates, and mouse position sharing.
-- **`PageGui`**: Similar to `AdvancedGui`, but incorporates an SPA Router for managing different pages. This class is preferred for creating GUIs.
-- **`AdvancedContainer`**: An extended version of the `Container` class, adapted to place slots according to the element slots' positions.
+- **`PageGui`**: A **Vanilla** GUI that has been modified to incorporate a **SPA Router** for managing different pages. This class is preferred for creating GUIs.
+- **`AdvancedContainer`**: An extended version of the `Container` class, adapted to place slots according to the positions of the elements.
 
 ## How to Contribute
 
