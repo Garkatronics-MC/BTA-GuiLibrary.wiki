@@ -38,3 +38,7 @@ ThemeManager.getInstance().addTheme("CUSTOM_THEME", customThemeProperties);
 ```
 
 > **Note**: Starting from version 1.1.0, you must pass the theme name and the name (defined when adding the texture for the theme) in the `Texture` constructor when creating an element that requests a texture.
+>Example:
+>```java
+new Texture("name", "theme"); // Get the texture from theme manager.
+```
