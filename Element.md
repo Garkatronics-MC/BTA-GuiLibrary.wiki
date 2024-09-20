@@ -1,109 +1,54 @@
 # IElement Interface
 
-The `IElement` interface represents a GUI element with methods to manage texture, position, configuration, child elements, and dependencies.
+## Key Interfaces and Classes
 
-## Methods
+### `IElement`
 
-### Texture Management
-- **`Texture getTexture()`**  
-  Retrieves the element's texture.
+The `IElement` interface represents a graphical element in the GUI. It defines methods for:
 
-- **`IElement setTexture(Texture texture)`**  
-  Sets the element's texture.
+- **Texture Management**: 
+  - `getTexture()`, `setTexture(Texture texture)`
+- **Positioning**: 
+  - `getX()`, `getY()`, `setPosition(int x, int y)`, `setGlobalPosition(int gx, int gy)`, `setPosition(Placement placement)`
+- **Child Management**: 
+  - `getChildren()`, `addChild(IElement child)`, `addChildren(IElement... children)`, `modifyChildren(IChildrenLambda lambda)`
+- **Configuration**: 
+  - `config(IElementConfigLambda<ElementConfig> configLambda)`, `getConfig()`
+- **Element Identification**:
+  - `getSid()`, `setSid(String sid)`, `getGroup()`, `setGroup(String group)`
+- **Drawing**: 
+  - `draw()` to render the element and its children.
 
-### Position Management
-- **`int getX()`**  
-  Retrieves the X position of the element.
+### `Element` (Abstract Class)
 
-- **`IElement setX(int x)`**  
-  Sets the X position of the element.
+`Element` is an abstract implementation of the `IElement` interface. It provides concrete methods for:
 
-- **`int getY()`**  
-  Retrieves the Y position of the element.
-
-- **`IElement setY(int y)`**  
-  Sets the Y position of the element.
-
-- **`IElement setPosition(int x, int y)`**  
-  Sets both the X and Y position of the element.
-
-### Size Management
-- **`int getWidth()`**  
-  Retrieves the width of the element.
-
-- **`int getHeight()`**  
-  Retrieves the height of the element.
-
-### Configuration
-- **`ElementConfig getConfig()`**  
-  Retrieves the element's configuration.
-
-- **`void setConfig(ElementConfig config)`**  
-  Sets the element's configuration.
-
-- **`IElement config(ElementConfig config)`**  
-  Sets the configuration and returns the element instance.
-
-### Child Element Management
-- **`List<IElement> getChildren()`**  
-  Retrieves the list of child elements.
-
-- **`IElement setChildren(IElement... children)`**  
-  Sets the child elements.
-
-- **`IElement addChildren(IElement... children)`**  
-  Adds child elements.
-
-### Dependencies
-- **`void setMc(Minecraft mc)`**  
-  Sets the Minecraft instance.
-
-- **`boolean hasDependency()`**  
-  Checks if the element has dependencies.
-
-### Rendering
-- **`void draw()`**  
-  Renders the element.
-
-### Position State
-- **`IElement setPositioned(boolean positioned)`**  
-  Marks whether the element has a set position.
-
-- **`boolean isPositioned()`**  
-  Checks if the element is positioned.
-
-### Group and ID Management
-- **`String getGroup()`**  
-  Retrieves the element's group.
-
-- **`String getSid()`**  
-  Retrieves the session identifier (SID) of the element.
-
-- **`IElement setSid(String sid)`**  
-  Sets the session identifier (SID).
-
-- **`IElement setGroup(String group)`**  
-  Sets the group for the element.
+- **Rendering**: Implements the `draw()` method to render both the element and its children.
+- **Child Management**: Handles adding, modifying, and positioning child elements.
+- **Position Handling**: 
+  - `setPosition(int x, int y)` adjusts the local and global position of the element.
+  - `setGlobalPosition(int gx, int gy)` updates global coordinates and ensures children are positioned relative to the parent.
+- **Error Handling**: Throws exceptions if dependencies, such as the Minecraft instance, are missing.
 
 ---
 
-# Element Class
+## Example Usage
 
-The `Element` class is an abstract base for GUI elements, implementing the `IElement` interface. It provides texture handling, position management, child element rendering, and dependency injection. It is designed to be extended for creating specialized GUI elements.
+Below is an example of how you can implement an element using the `Element` class.
 
-## Key Features
+```java
+public class CustomElement extends Element {
 
-- **Texture Management**: Handles the texture associated with the element and its rendering.
+    public CustomElement(Texture texture) {
+        super(texture);
+    }
 
-- **Positioning**: Manages the X and Y coordinates of the element, as well as its position relative to the screen.
-
-- **Child Element Handling**: Supports adding and positioning nested child elements.
-
-- **Configuration**: Integrates with `ElementConfig` for theme and placement configurations.
-
-- **Dependency Injection**: Injects necessary dependencies, such as the Minecraft instance, into child elements.
-
-- **Rendering**: Renders the element and its children, considering various placements.
+    @Override
+    public void drawIt() {
+        super.drawIt();
+        // Custom drawing logic here
+    }
+}
 
 ## Intended Usage
 
