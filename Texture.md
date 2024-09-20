@@ -45,5 +45,5 @@ myTexture.setFrameX(1);
 myTexture.setFrameY(0);
 
 // In your render method
-Minecraft mc = Minecraft.getMinecraft();
+Minecraft mc = Minecraft.getMinecraft(this);
 myTexture.draw(mc, 100, 100); // Draws the texture at (100, 100)
