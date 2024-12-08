@@ -4,10 +4,7 @@ The **philosophy** of this framework is to avoid altering the existing code of *
 
 # **How It Works**
 
-This framework employs a **hierarchy of nodes**, where a parent node contains child nodes. It utilizes the following classes:
-
-- **`PageGui`**: A **Vanilla** GUI that has been modified to incorporate a **SPA Router** for managing different pages. This class is preferred for creating GUIs.
-- **`AdvancedContainer`**: An extended version of the `Container` class, adapted to place slots according to the positions of the elements.
+...
 
 ## How to Contribute
 
