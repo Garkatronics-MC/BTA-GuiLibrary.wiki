@@ -587,7 +587,7 @@ XML files use a specific syntax. When I implemented it, I created a schema so th
 
 As shown above, you can use XML tags to design your GUI without writing any Java code.
 
-Additionally, I worked on a Template System. You can load components from modules using their domain and use the "<call>" tag to "copy-paste" and keep your XML code clean. You can also load these templates from Java to use them like React components!
+Additionally, I worked on a Template System. You can load components from modules using their domain and use the "call" tag to "copy-paste" and keep your XML code clean. You can also load these templates from Java to use them like React components!
 
 ## YAML
 With YAML, you can style your GUI using simple style properties—without needing any Java code! It's similar to CSS.
