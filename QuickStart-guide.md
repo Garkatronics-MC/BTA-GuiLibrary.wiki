@@ -86,7 +86,6 @@ Select:
     textColor: "000000"
 
 ```
-## Instead of this code
 
 **MainGuiMenu.class**
 ```java
@@ -113,7 +112,7 @@ public class MainPage extends Page {
 }
 ```
 
-Instead of
+## Instead of this code
 
 ```java
 //
