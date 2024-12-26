@@ -9,7 +9,9 @@ Why are XML and YAML so important?
 
 Because they offer an easier and faster way to build your GUI without the need for loops or complex math.
 
-BUI implements a "DOM" (Document Object Model) and styling sheets. This means you can use the following:
+BUI implements a "DOM" (Document Object Model) and styling sheets. 
+
+This means you can use the following code:
 
 **BUI Main Menu**
 
@@ -84,6 +86,7 @@ Select:
     textColor: "000000"
 
 ```
+## Instead of this code
 
 **MainGuiMenu.class**
 ```java
