@@ -42,7 +42,7 @@ BUI implements a "DOM" (Document Object Model) and Styling sheets, this means yo
     </body>
 
 </root>
-
+```
 ```yaml
 SharedProperties:
   textShadow: false
