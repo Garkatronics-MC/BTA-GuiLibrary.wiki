@@ -2,10 +2,6 @@
 
 The **philosophy** of this framework is to avoid altering the existing code of **Minecraft**. The design aims to keep the original code intact while providing an **extensible** and **flexible** system for managing **Graphical User Interfaces (GUIs)**.
 
-# **How It Works**
-
-...
-
 ## How to Contribute
 
 ### Set Up Your Development Environment:
