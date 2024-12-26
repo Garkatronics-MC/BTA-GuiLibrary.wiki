@@ -6,6 +6,7 @@ This update brings significant changes:
 * Various other improvements, fixes and features
 
 Why are XML and YAML so important?
+
 Because they offer an easier and faster way to build your GUI without the need for loops or complex math.
 
 BUI implements a "DOM" (Document Object Model) and styling sheets. This means you can use the following:
