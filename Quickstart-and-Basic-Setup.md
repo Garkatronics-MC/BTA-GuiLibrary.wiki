@@ -51,7 +51,7 @@ public class ExampleGui extends AdvancedGuiContainer {
 
 }
 ```
-
+Your GUI Logic
 ```java
 
 package deus.guilib.examples.exampleGui;
@@ -78,5 +78,10 @@ public class ExamplePage extends Page {
 }
 
 ```
+## XML AND YAML
+
+### Use schemas for autocompletion
+
+## Using templates from xml and from java
 
 
