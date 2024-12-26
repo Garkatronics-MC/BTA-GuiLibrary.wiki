@@ -600,11 +600,11 @@ With the current system, you can create your own custom styles for your mod.
 ## Basic Classes
 To master BUI quickly, here are the main classes you should be aware of:
 
-INode.java
-Root.java
-Node.java
+* INode.java
+* Root.java
+* Node.java
 
-AdvancedContainer.java
-AdvancedGuiContainer.java
-AdvancedGuiScreen.java
-Router.java
+* AdvancedContainer.java
+* AdvancedGuiContainer.java
+* AdvancedGuiScreen.java
+* Router.java
