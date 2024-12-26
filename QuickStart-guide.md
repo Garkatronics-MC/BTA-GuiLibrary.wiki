@@ -3,8 +3,8 @@ This update brings significant changes:
 
 * XML Support for HTML
 * YAML Support for CSS
+* Various other improvements, fixes and features
 
-Various other improvements and features
 Why are XML and YAML so important?
 Because they offer an easier and faster way to build your GUI without the need for loops or complex math.
 
