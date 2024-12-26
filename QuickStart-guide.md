@@ -83,8 +83,6 @@ Select:
 ```
 
 ```java
-
-```
 public class MainPage extends Page {
 
 	public MainPage(Router router, String... text) {
