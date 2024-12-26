@@ -1,16 +1,17 @@
-## 2.0.0 Main changes
-This update is so big.
+## 2.0.0 Main Changes
+This update brings significant changes:
 
-* XML Support as HTML
-* YAML Support as CSS
-* Other changes and features
+* XML Support for HTML
+* YAML Support for CSS
 
-Why xml and yaml are so important?
-Because is more easier and fast way to build your GUI without loops and maths
+Various other improvements and features
+Why are XML and YAML so important?
+Because they offer an easier and faster way to build your GUI without the need for loops or complex math.
 
-BUI implements a "DOM" (Document Object Model) and Styling sheets, this means you could use this:
+BUI implements a "DOM" (Document Object Model) and styling sheets. This means you can use the following:
 
-**BUI Main menu**
+**BUI Main Menu**
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 
@@ -571,22 +572,36 @@ public class GuiMainMenu extends GuiScreen {
 
 ```
 
-To make your functional gui
+## Functional GUI
+To create your functional GUI, BUI provides many pre-built Elements for your GUI, so you don’t need to build everything from scratch. If you want to add your own custom element, you can extend the Node.java class or implement its interface INode.java.
+
+BUI is modular, so you can use individual nodes to draw them in your classic GUI or, if necessary, use the advanced GUI classes for more complex GUIs in your mod. The simpler elements can be drawn by hand.
+
+BUI also provides a GuiHelper class that helps with public static variables like mouseX and mouseY positions, as well as other functions to manage XML files.
 
 ## XML
+XML files use a specific syntax. When I implemented it, I created a schema so that users can benefit from autocompletion with error checking in IntelliJ IDEA.
+
+As shown above, you can use XML tags to design your GUI without writing any Java code.
+
+Additionally, I worked on a Template System. You can load components from modules using their domain and use the <call> tag to "copy-paste" and keep your XML code clean. You can also load these templates from Java to use them like React components!
 
 ## YAML
+With YAML, you can style your GUI using simple style properties—without needing any Java code! It's similar to CSS.
+
+With the current system, you can create your own custom styles for your mod.
+
+## Compatibility
+* Resource Packs: Assets can overwrite XML and YAML files.
 
 ## Basic Classes
+To master BUI quickly, here are the main classes you should be aware of:
 
-## Setup
+INode.java
+Root.java
+Node.java
 
-
-## The GUI of your block
-
-First I want explain some stuff...
-
-If you want use **BUI** for the GUI of your block, `AdvancedContainer` and `AdvancedGuiContainer` are the clases you need.
-
-The first one it's the classic container of your block, that's manage the logic of it.
-And the second one is the classic gui of your block but so much enhanced and changed the way of work.
+AdvancedContainer.java
+AdvancedGuiContainer.java
+AdvancedGuiScreen.java
+Router.java
