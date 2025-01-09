@@ -75,3 +75,8 @@
     # Number of pixels taken from the right edge.
     right: 6
 ```
+## How to use
+```yaml
+  - at: sometag
+    backgroundImage: .$BUI.DEFAULT.SLIDER.BGI # Texture ID
+```
