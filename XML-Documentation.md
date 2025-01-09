@@ -45,7 +45,8 @@ This document explains the XML schema for defining GUI elements in a library. Th
 ---
 
 ### **5. call**
-- **Purpose**: Invokes components by specifying the name in the `component` attribute.
+- **Purpose**: Invokes components by specifying the domain in the `component` attribute.
+- **Example**: main.bui.test | main (templates.name), bui (module.name), test (component.name)
 - **Attributes**:
   - `component` (string): Name of the component to call.
 
@@ -61,9 +62,7 @@ This document explains the XML schema for defining GUI elements in a library. Th
 - **Purpose**: Defines a slot for child elements. Only works within container tags.
 - **Attributes**:
   - `maxItemAmount` (integer): Maximum number of items allowed in the slot.
-  - `id` (string): Slot identifier.
-  - `group` (string): Group to which the slot belongs.
-
+  - Inherits from `BaseNode`.
 ---
 
 ### **8. inventory**
@@ -101,12 +100,6 @@ This document explains the XML schema for defining GUI elements in a library. Th
 - **Attributes**:
   - `maxScroll` (string): Maximum scroll limit.
   - `minScroll` (string): Minimum scroll limit.
-
----
-
-### **14. panel**
-- **Purpose**: Groups related elements in the GUI.
-- **Attributes**: Inherits from `BaseNode`.
 
 ---
 
