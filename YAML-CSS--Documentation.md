@@ -1,6 +1,4 @@
-# JSON Schema - Documentation
-
-This documentation describes the structure and properties of the provided JSON schema.
+This documentation describes the structure and properties of the YAML CSS JSON schema.
 
 ---
 
