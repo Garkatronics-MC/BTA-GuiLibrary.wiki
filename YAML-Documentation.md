@@ -135,7 +135,137 @@ This documentation describes the structure and properties of the provided JSON s
   - **Type**: `string`
   - **Allowed Values**: (Same values as **childrenPlacement**).
 
-... *(continues with the remaining properties of **SharedProperties** following the same format)* ...
+- **border**:
+  - **Type**: `string`
+  - **Default Value**: `none`
+  - **Description**: The width of the border line and the color, e.g., `2px #RRGGBB`.
+
+- **border-top**:
+  - **Type**: `string`
+  - **Description**: Width and color of the top border line, e.g., `2px #RRGGBB`.
+
+- **border-bottom**:
+  - **Type**: `string`
+  - **Description**: Width and color of the bottom border line, e.g., `2px #RRGGBB`.
+
+- **border-left**:
+  - **Type**: `string`
+  - **Description**: Width and color of the left border line, e.g., `2px #RRGGBB`.
+
+- **border-right**:
+  - **Type**: `string`
+  - **Description**: Width and color of the right border line, e.g., `2px #RRGGBB`.
+
+- **textColor**:
+  - **Type**: `string`
+  - **Description**: Text color in hexadecimal format, e.g., `#RRGGBB`.
+
+- **textShadow**:
+  - **Type**: `boolean`
+  - **Description**: Enables or disables shadow for text.
+
+- **lineHeight**:
+  - **Type**: `string`
+  - **Description**: Line height for label text.
+
+- **direction**:
+  - **Type**: `string`
+  - **Allowed Values**:
+    - `vertically`
+    - `horizontally`
+  - **Description**: The direction of a bar or scroll bar element.
+
+- **focusBackgroundColor**:
+  - **Type**: `string`
+
+- **focusTextColor**:
+  - **Type**: `string`
+
+- **focusBorderColor**:
+  - **Type**: `string`
+
+- **defaultBorderColor**:
+  - **Type**: `string`
+
+- **defaultBackgroundColor**:
+  - **Type**: `string`
+
+- **defaultTextColor**:
+  - **Type**: `string`
+
+- **drawBackground**:
+  - **Type**: `boolean`
+
+- **cursorBlinkInterval**:
+  - **Type**: `integer`
+
+- **cursorCharacter**:
+  - **Type**: `string`
+
+- **scrollBarLength**:
+  - **Type**: `integer`
+
+- **progressBarFullBackground**:
+  - **Type**: `string`
+
+- **progressBarSmoothingFactor**:
+  - **Type**: `number`
+
+- **pressedBorderColor**:
+  - **Type**: `string`
+
+- **pressedBackgroundColor**:
+  - **Type**: `string`
+
+- **scrollBarVisible**:
+  - **Type**: `boolean`
+
+- **thumbHeight**:
+  - **Type**: `string`
+
+- **thumbWidth**:
+  - **Type**: `string`
+
+- **scrollBarSize**:
+  - **Type**: `string`
+
+- **overflow**:
+  - **Type**: `string`
+  - **Allowed Values**:
+    - `hide`
+    - `view`
+  - **Default Value**: `view`
+
+- **scrollBarColor**:
+  - **Type**: `string`
+
+- **scrollBarThumbColor**:
+  - **Type**: `string`
+
+- **layoutSpacing**:
+  - **Type**: `string`
+
+- **layoutCenterItems**:
+  - **Type**: `boolean`
+
+- **layoutItemsFromCenter**:
+  - **Type**: `boolean`
+  - **Default Value**: `false`
+
+- **bgHeight**:
+  - **Type**: `string`
+
+- **bgWidth**:
+  - **Type**: `string`
+
+- **imageScale**:
+  - **Type**: `string`
+
+- **imageScaleWidth**:
+  - **Type**: `string`
+
+- **imageScaleHeight**:
+  - **Type**: `string`
 
 ---
 
@@ -153,3 +283,4 @@ This documentation describes the structure and properties of the provided JSON s
    - Includes all properties defined in **SharedProperties**.
 
 ---
+
