@@ -37,7 +37,7 @@ This document explains the XML schema for defining GUI elements in a library. Th
 ---
 
 ### **4. templates**
-- **Purpose**: Acts as a container for reusable templates.
+- **Purpose**: Acts as a container for modules.
 - **Attributes** (Inherited from `LogicalElement`):
   - `src` (string): Optional.
   - `name` (string): **Required**. Name of the template.
