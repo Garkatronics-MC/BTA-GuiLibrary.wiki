@@ -132,6 +132,4 @@ Select:
     layoutSpacing: 2px
     layoutCenterItems: false
     border: 1px 0x000000
-
-
 ```
