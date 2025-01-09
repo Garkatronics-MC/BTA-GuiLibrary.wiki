@@ -49,23 +49,4 @@
 
 </root>
 
-        <!--
-
-<div id="mainContainer">
-            <label id="mainTitle" maxTextLength="1000">UIs Detected from assets and GuiLib folders</label>
-
-            <div id="centerContainer">
-                <layout direction="vertical">
-                    <call group="bui_options_pathButton" component="bui.options.pathButton" />
-                    <call group="bui_options_pathButton" component="bui.options.pathButton" />
-
-
-                </layout>
-            </div>
-        </div>
-
-
-
-         -->
-
 ```
