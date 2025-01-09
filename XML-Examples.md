@@ -48,5 +48,45 @@
     </body>
 
 </root>
+```
 
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<root xmlns="GUI-LIBRARY-HTML-SCHEMA">
+
+    <link src="/assets/guilib/uis/defaults/defaults.yaml"/>
+    <link src="/assets/guilib/uis/UIprojectsDetected/styles.yaml"/>
+
+    <templates name="bui">
+        <module name="options">
+            <component name="pathButton">
+                <layout direction="horizontal">
+                    <button id="bui.options.pathButton.button" group="bui.options.pathButton.buttons">
+                        <label>
+                        </label>
+                    </button>
+                </layout>
+            </component>
+        </module>
+    </templates>
+
+    <body>
+        <div id="mainContainer">
+            <label group="bui.title" maxTextLength="1000">UIs Detected from assets and GuiLib folders</label>
+            <button id="backButton">
+                <label>
+                    x
+                </label>
+            </button>
+
+            <div id="centerContainer">
+                <scrollableLayout id="mainScrollableLayout" minScroll="infinite" maxScroll="0">
+                </scrollableLayout>
+            </div>
+        </div>
+
+    </body>
+
+</root>
 ```
